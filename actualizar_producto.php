@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     try {
-        // Hacemos el UPDATE. Fíjate que NO actualizamos el "codigo" para respetar la regla de negocio.
+        // Hacemos el UPDATE.
         $sql = "UPDATE Producto 
                 SET nombre = :nombre, 
                     id_categoria = :id_categoria, 
