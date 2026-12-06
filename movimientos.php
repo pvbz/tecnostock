@@ -1,5 +1,4 @@
 <?php
-// movimientos.php
 session_start();
 require_once 'conexion.php';
 
