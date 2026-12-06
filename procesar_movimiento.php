@@ -1,5 +1,4 @@
 <?php
-// procesar_movimiento.php
 session_start();
 require_once 'conexion.php';
 
