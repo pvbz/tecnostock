@@ -1,5 +1,4 @@
 <?php
-// procesar_producto.php
 session_start();
 require_once 'conexion.php';
 
